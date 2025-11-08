@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Meteorite Journey Visualizer",
+  "description": "An intelligent AI application that analyzes images of rocks. If a meteorite is detected, it generates a stunning 8-image visual journey of its travel through space to Earth. If not, it provides a simple notification.",
+  "requestFramePermissions": []
+}
